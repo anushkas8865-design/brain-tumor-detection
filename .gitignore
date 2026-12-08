@@ -1,0 +1,32 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Original dataset and ZIP
+/BrainTumarDataSet (1)/
+/BrainTumarDataSet (1).zip
+
+# Backups
+/backups/
+
+# Trained model files (large)
+*.keras
+
+# Original source notebooks
+/notebook10b8d11455 (1).ipynb
+/notebookd486291425 (3).ipynb
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
